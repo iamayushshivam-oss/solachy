@@ -424,3 +424,27 @@ footer {
 .about-us-choose>p{
     text-align: justify;
 }
+
+#productHeader{
+    top: 0px;
+    position: static;
+}
+#productSection{
+    background-color: #F2F2F6;
+}
+
+#productTitle{
+    font-weight: 400;
+    font-size: 16px;
+}
+#productText{
+    font-weight: 600;
+    font-size: 18px;
+}
+#productText:hover{
+    color: #7FB140;
+}
+.AsideProduct{
+    height: 250px;
+    padding: 15px;
+}

@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://owlcarousel2.github.io/OwlCarousel2/assets/owlcarousel/assets/owl.carousel.min.css"
+        rel="stylesheet">
+    <link href="https://owlcarousel2.github.io/OwlCarousel2/assets/owlcarousel/assets/owl.theme.default.min.css"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div class="  iconFixedMobile">
+        <div class="iconborder">
+            <i class="fa-solid fa-envelope "></i>
+            Enquire Now
+        </div>
+        <div class="iconborder">
+            <i class="fa-brands fa-whatsapp "></i>
+            WhatsApp
+        </div>
+        <div class="iconborder">
+            <i class="fa-solid fa-phone "></i>
+            Call Now
+        </div>
+
+    </div>
+
+
+    <div class="iconFixed">
+        <i class="fa-solid fa-envelope"></i>
+        <i class="fa-brands fa-whatsapp"></i>
+        <i class="fa-solid fa-phone"></i>
+    </div>
+    <!-- enquiry model -->
+    <div class="modal fade" id="enmodal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="ModalLabel">Enquiry Form</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="formSection">
+                        <form action="">
+                            <input type="text" placeholder="Your Name*" class="mb-3 form-control">
+                            <input type="email" placeholder="Your Email*" class="mb-3 form-control">
+                            <input type="tel" placeholder="Your Number*" class="mb-3 form-control">
+                            <textarea name="" placeholder="Massage" id="" class="mb-3 form-control"></textarea>
+                        </form>
+                        <button>SEND MASSAGE</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- header mobile nav -->
+    <div class="offcanvas offcanvas-start " id="mobileMenu">
+        <div class="offcanvas-header p-0">
+            <h5 class="offcanvas-title" id="offcanvasExampleLabel">
+                <img src="images/imgi_7_logo-1.png" width="120" alt="">
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a href="Index.html" class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about-us.html" class="nav-link active">ABOUT US</a>
+                </li>
+                <li class="nav-item">
+                    <a href="products.html" class="nav-link active">PRODUCTS</a>
+                </li>
+                <li class="nav-item">
+                    <a href="" class="nav-link active">BLOG</a>
+                </li>
+                <li class="nav-item">
+                    <a href="" class="nav-link active">CONTACT US</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+    <!-- header -->
+    <header class="container-fluid  bg-white p-0 px-lg-3 " id="productHeader">
+        <nav class="navbar navbar-expand-lg">
+            <a href="#" class="navbar-brand">
+                <img src="images/imgi_7_logo-1.png" width="120" alt="">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end menu">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a href="Index.html" class="nav-link active">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about-us.html" class="nav-link active">ABOUT US</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="products.html" class="nav-link active">PRODUCTS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="blog.html" class="nav-link active">BLOG</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="" class="nav-link active">CONTACT US</a>
+                    </li>
+
+                </ul>
+                <button class="enquirybtn" data-bs-toggle="modal" data-bs-target="#enmodal">enquire now</button>
+
+            </div>
+        </nav>
+    </header>
+
+    <section class="container-fluid p-0">
+        <div class="container " id="productSection">
+
+
+            <div class="d-flex gap-2">
+                <p>
+                    <a class=" text-black text-decoration-none" href="index.html">HOME</a>
+                </p>
+                |
+                <p>
+                    <a class=" text-black text-decoration-none" href="products.html">Product</a>
+                </p>
+            </div>
+
+
+
+            <div class="row g-3">
+                <aside class="col-lg-3 col-sm-12 col-12">
+                    <h4>
+                        Product Categories
+                    </h4>
+                    <ul class="bg-white AsideProduct">
+                        <li>HVAC Products (3)</li>
+                        <li>Illumination & Light</li>
+                        <li>sources (6)</li>
+                        <li>LED FIXTURES (10)</li>
+                        <li>Ventilation Products (4)</li>
+                        <li>Wires (1)</li>
+                        <li>Wiring Accessories (3)</li>
+                    </ul>
+
+                </aside>
+
+                <div class="col-lg-9 col-sm-12 col-12">
+
+                    <div class="row g-2">
+
+                        <div class="col-lg-4 col-sm-4 col-12 mb-4">
+                            <div class="card" id="ProductCard">
+                                <img src="images/SLY400WFLT-1024x1024.png" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title text-secondary " id="productTitle">LED FIXTURES</h5>
+                                    <p class="card-text" id="productText">LED FLOOD LIGHTS</p>
+                                    <a href="#" class="btn btn-secondary btn-sm">Details</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-sm-4 col-12 mb-4">
+                            <div class="card" id="ProductCard">
+                                <img src="images/imgi_31_SLYGFL10WB-1024x1024.png" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title text-secondary " id="productTitle">LED FIXTURES</h5>
+                                    <p class="card-text" id="productText">LED FLOOD LIGHTS</p>
+                                    <a href="#" class="btn btn-secondary btn-sm">Details</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-sm-4 col-12 mb-4">
+                            <div class="card" id="ProductCard">
+                                <img src="images/imgi_32_SLY15A7815-1024x1024.png" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title text-secondary " id="productTitle">LED FIXTURES</h5>
+                                    <p class="card-text" id="productText">LED FLOOD LIGHTS</p>
+                                    <a href="#" class="btn btn-secondary btn-sm">Details</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-sm-4 col-12 mb-4">
+                            <div class="card" id="ProductCard">
+                                <img src="images/imgi_33_SLYSW2G13AU-1024x1024.png" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title text-secondary " id="productTitle">LED FIXTURES</h5>
+                                    <p class="card-text" id="productText">LED FLOOD LIGHTS</p>
+                                    <a href="#" class="btn btn-secondary btn-sm">Details</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-sm-4 col-12 mb-4">
+                            <div class="card" id="ProductCard">
+                                <img src="images/imgi_34_SLYSW4G004-1024x1024.png" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title text-secondary " id="productTitle">LED FIXTURES</h5>
+                                    <p class="card-text" id="productText">LED FLOOD LIGHTS</p>
+                                    <a href="#" class="btn btn-secondary btn-sm">Details</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-sm-4 col-12 mb-4">
+                            <div class="card" id="ProductCard">
+                                <img src="images/imgi_35_SLYFAF6001-1024x1024.png" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title text-secondary " id="productTitle">LED FIXTURES</h5>
+                                    <p class="card-text" id="productText">LED FLOOD LIGHTS</p>
+                                    <a href="#" class="btn btn-secondary btn-sm">Details</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-sm-4 col-12 mb-4">
+                            <div class="card" id="ProductCard">
+                                <img src="images/imgi_36_white_-1024x1024.png" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title text-secondary " id="productTitle">LED FIXTURES</h5>
+                                    <p class="card-text" id="productText">LED FLOOD LIGHTS</p>
+                                    <a href="#" class="btn btn-secondary btn-sm">Details</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-sm-4 col-12 mb-4">
+                            <div class="card" id="ProductCard">
+                                <img src="images/imgi_37_SLYHSF26008-1024x1024.png" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title text-secondary " id="productTitle">LED FIXTURES</h5>
+                                    <p class="card-text" id="productText">LED FLOOD LIGHTS</p>
+                                    <a href="#" class="btn btn-secondary btn-sm">Details</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-sm-4 col-12 mb-4">
+                            <div class="card" id="ProductCard">
+                                <img src="images/imgi_38_SLYAU60008-1024x1024.png" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title text-secondary " id="productTitle">LED FIXTURES</h5>
+                                    <p class="card-text" id="productText">LED FLOOD LIGHTS</p>
+                                    <a href="#" class="btn btn-secondary btn-sm">Details</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-sm-4 col-12 mb-4">
+                            <div class="card" id="ProductCard">
+                                <img src="images/imgi_39_SLYFW2CX1.5MM-1024x1024.png" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title text-secondary " id="productTitle">LED FIXTURES</h5>
+                                    <p class="card-text" id="productText">LED FLOOD LIGHTS</p>
+                                    <a href="#" class="btn btn-secondary btn-sm">Details</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-sm-4 col-12 mb-4">
+                            <div class="card" id="ProductCard">
+                                <img src="images/CCL1_2X0.71MM-1024x1024.png" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title text-secondary " id="productTitle">LED FIXTURES</h5>
+                                    <p class="card-text" id="productText">LED FLOOD LIGHTS</p>
+                                    <a href="#" class="btn btn-secondary btn-sm">Details</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-sm-4 col-12 mb-4">
+                            <div class="card" id="ProductCard">
+                                <img src="images/COMGMCC18K-1024x1024.png" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title text-secondary " id="productTitle">LED FIXTURES</h5>
+                                    <p class="card-text" id="productText">LED FLOOD LIGHTS</p>
+                                    <a href="#" class="btn btn-secondary btn-sm">Details</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <footer class="container-fluid py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-sm-6">
+                    <div class="socialmedia">
+                        <figure>
+                            <img class="img-fluid" src="images/imgi_7_logo-1.png" width="150px" alt="">
+                        </figure>
+                        <p>Transform Your Space with Solachey!</p>
+                        <h6>Social Media:</h6>
+                        <div class="mt-4">
+                            <i class="fa-brands fa-facebook-f" style="color: #58b94b;"></i>
+                            <i class="fa-brands fa-instagram" style="color: #58b94b;"></i>
+                            <i class="fa-brands fa-youtube" style="color: #58b94b;"></i>
+                            <i class="fa-brands fa-linkedin" style="color: #58b94b;"></i>
+                        </div>
+
+
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-sm-6">
+                    <div class="addressColum">
+                        <h6 class="mb-4">Address</h6>
+                        <p class="mb-4">18 St, Shuwaikh Industrial Kuwait</p>
+                        <h5 class="mb-4">Working Hours – </h5>
+
+                        <div>
+                            <h5 class="">Shuwaikh – Kuwait</h5>
+                            <p>
+                                Saturday – Thursday: 8:00 AM –
+                                1:30 PM, 3:30 PM – 8:00 PM,
+                                Friday: Closed
+                            </p>
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-3 col-sm-4 me-auto">
+                    <div class="catogeries">
+                        <h6>CATEGORIES</h6>
+                        <ul class="">
+                            <li>HVAC Products</li>
+                            <li>Illumination & Light sources</li>
+                            <li>LED FIXTURES</li>
+                            <li>Ventilation Products</li>
+                            <li>Wires</li>
+                            <li>Wiring Accessories</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-sm-6">
+                    <div class="formSection">
+                        <h6 class="mb-4">Enquire Now</h6>
+                        <form action="">
+                            <input type="text" placeholder="Your Name*" class="mb-3 form-control">
+                            <input type="email" placeholder="Your Email*" class="mb-3 form-control">
+                            <input type="tel" placeholder="Your Number*" class="mb-3 form-control">
+                            <textarea name="" placeholder="Massage" id="" class="mb-3 form-control"></textarea>
+                        </form>
+                        <button>SEND MASSAGE</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://owlcarousel2.github.io/OwlCarousel2/assets/owlcarousel/owl.carousel.js">
+</script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/app.js"></script>
+
+</html>
